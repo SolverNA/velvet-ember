@@ -1281,6 +1281,14 @@ what causes this? - .CodeMirror.cm-spell-error setting red a squiggly line as ba
    ══════════════════════════════════════════════════════ */
 .theme-dark,
 .theme-light {
+  /* Цвета заголовков для режима просмотра */
+  --h1-color: #e24c60;
+  --h2-color: #1a6aad;
+  --h3-color: #e2b850;
+  --h4-color: #1f6cb0;
+  --h5-color: #1f6cb0;
+  --h6-color: #1a6aad;
+
   /* Rose Quartz */
   --pink:            #e24c60;
   --pink-100:        rgba(226, 76, 96, 0.10);
